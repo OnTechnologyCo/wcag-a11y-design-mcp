@@ -1,0 +1,30 @@
+{
+  "name": "@ontechnologyco/wcag-a11y-design-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "100% offline, zero-dependency WCAG 2.2 Accessibility, Contrast Ratio, ARIA, CSS & W3C Design Tokens MCP Server for Claude & Cursor.",
+  "bin": {
+    "wcag-a11y-design-mcp": "./src/server.js"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "wcag",
+    "accessibility",
+    "a11y",
+    "contrast",
+    "aria",
+    "design-tokens",
+    "css",
+    "offline"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
